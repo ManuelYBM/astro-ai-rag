@@ -1,0 +1,21 @@
+{
+  "youtube_id": "efRAd7IcoTo",
+  "catalog_title": "Salsa en Parejas Intermedio Avanzado : 180 y Cuba Libre",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=efRAd7IcoTo",
+  "attempted_at_utc": "2026-12-07T19:45:38.864335+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 83,
+  "word_occurrences": 597,
+  "raw_path": "data/raw/transcripts/efRAd7IcoTo.json",
+  "raw_sha256": "67e1816ba65b7261d04a1dad7367ba8037dd0a1dc5d26655961ea39986691939",
+  "normalized_path": "data/transcripts/efRAd7IcoTo.jsonl",
+  "normalized_sha256": "2996b5f5b49c84597e18522fd3ace666d5136d5452c2f50f5eb516a9ac50cf18"
+}

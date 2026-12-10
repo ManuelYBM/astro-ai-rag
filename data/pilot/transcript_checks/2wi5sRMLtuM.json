@@ -1,0 +1,21 @@
+{
+  "youtube_id": "2wi5sRMLtuM",
+  "catalog_title": "Salsa en Parejas Nivel 1 Basico vueltas",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=2wi5sRMLtuM",
+  "attempted_at_utc": "2026-12-07T19:45:23.024397+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 107,
+  "word_occurrences": 718,
+  "raw_path": "data/raw/transcripts/2wi5sRMLtuM.json",
+  "raw_sha256": "0f2b9f6f69bb1c0897b7acf56df85353a4cc96d6566b35b3117bc523dd93f5f5",
+  "normalized_path": "data/transcripts/2wi5sRMLtuM.jsonl",
+  "normalized_sha256": "d2ff3eddb4e7d1b5ae9e43ba659f8b47604f5cdb6c596d7c967d1a08c703fb8e"
+}

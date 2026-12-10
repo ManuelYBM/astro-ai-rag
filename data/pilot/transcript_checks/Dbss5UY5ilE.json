@@ -1,0 +1,21 @@
+{
+  "youtube_id": "Dbss5UY5ilE",
+  "catalog_title": "Bachata Pasos Libres: Básico - 02",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=Dbss5UY5ilE",
+  "attempted_at_utc": "2026-12-07T19:45:06.180718+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 151,
+  "word_occurrences": 1141,
+  "raw_path": "data/raw/transcripts/Dbss5UY5ilE.json",
+  "raw_sha256": "29cd8144e5b24df63b36ff298a63b7dcef271affb9ee9cf6906b4ed3b0330846",
+  "normalized_path": "data/transcripts/Dbss5UY5ilE.jsonl",
+  "normalized_sha256": "c3736b36c550b5911b9f881352f54a0a8644b249838896bec7bac20e8688ebe0"
+}

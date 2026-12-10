@@ -1,0 +1,21 @@
+{
+  "youtube_id": "wIN138HSG0I",
+  "catalog_title": "Clase de parejas intermedio avanzado 2 de mayo 22",
+  "collections": [
+    "Salsa en Parejas Avanzado"
+  ],
+  "url": "https://www.youtube.com/watch?v=wIN138HSG0I",
+  "attempted_at_utc": "2026-12-07T19:45:36.794914+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 63,
+  "word_occurrences": 346,
+  "raw_path": "data/raw/transcripts/wIN138HSG0I.json",
+  "raw_sha256": "eb9f7b8e60abf2c9fd842cfeae0d3e21f909e240a199902725964453346f11e3",
+  "normalized_path": "data/transcripts/wIN138HSG0I.jsonl",
+  "normalized_sha256": "04b299a40cddb6ef5fba3949246dfa699f40fee63a8f9cc82ce3e4c86de07b9e"
+}

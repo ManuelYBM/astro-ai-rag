@@ -1,0 +1,21 @@
+{
+  "youtube_id": "lbiFkaUcaCg",
+  "catalog_title": "Salsa en Parejas Basico Nivel 2 Cross vueltas",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=lbiFkaUcaCg",
+  "attempted_at_utc": "2026-12-07T19:45:12.967611+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 118,
+  "word_occurrences": 849,
+  "raw_path": "data/raw/transcripts/lbiFkaUcaCg.json",
+  "raw_sha256": "0d84c5b74f80563163c3e50af8954de3abee39882fe43e3c3d4bf8b47e1c194b",
+  "normalized_path": "data/transcripts/lbiFkaUcaCg.jsonl",
+  "normalized_sha256": "357153ae57de5c5451b900fba124d7b35effa37e81c8145685da2bc6916fff66"
+}

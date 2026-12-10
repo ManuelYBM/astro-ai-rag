@@ -1,0 +1,21 @@
+{
+  "youtube_id": "CQt5AN7aMas",
+  "catalog_title": "Salsa en Parejas nivel 1 : Enchufa y vueltas",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=CQt5AN7aMas",
+  "attempted_at_utc": "2026-12-07T19:45:24.402575+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 107,
+  "word_occurrences": 736,
+  "raw_path": "data/raw/transcripts/CQt5AN7aMas.json",
+  "raw_sha256": "26f36f8be09de97fb9a41f89e6595717c822d014ed8b8dcbab5acd3411eb8fc9",
+  "normalized_path": "data/transcripts/CQt5AN7aMas.jsonl",
+  "normalized_sha256": "b9bb35e2cd929b1d99804429f2b1bf49ced5a71dfc421322173ef654d70e787c"
+}

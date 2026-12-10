@@ -1,0 +1,21 @@
+{
+  "youtube_id": "bMyjEZTbTUs",
+  "catalog_title": "Salsa en Parejas Básico : Vuelta izquierda de Leader",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=bMyjEZTbTUs",
+  "attempted_at_utc": "2026-12-07T19:45:21.920543+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 141,
+  "word_occurrences": 968,
+  "raw_path": "data/raw/transcripts/bMyjEZTbTUs.json",
+  "raw_sha256": "9ce9eefdb84b22027b594a99f432c139de1c7390ddf12fff6b5d7f5e8ac2eda9",
+  "normalized_path": "data/transcripts/bMyjEZTbTUs.jsonl",
+  "normalized_sha256": "7bb9451a4cfea1b8d376450602c0cfc83ad8bb9fc654e35f7216a10b7ac54f5a"
+}

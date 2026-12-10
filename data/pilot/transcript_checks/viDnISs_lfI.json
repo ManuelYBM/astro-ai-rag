@@ -1,0 +1,21 @@
+{
+  "youtube_id": "viDnISs_lfI",
+  "catalog_title": "Salsa en pareja nivel 2 Cross enchufa y vuelta",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=viDnISs_lfI",
+  "attempted_at_utc": "2026-12-07T19:45:26.220427+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 76,
+  "word_occurrences": 521,
+  "raw_path": "data/raw/transcripts/viDnISs_lfI.json",
+  "raw_sha256": "34f45a0c907606ee474384ffdbf33576dc0cd1443bc8f91810f28d65568cae3d",
+  "normalized_path": "data/transcripts/viDnISs_lfI.jsonl",
+  "normalized_sha256": "8df955a9e7b100c03a376e4baa033742ea64649cb8ba77d42eeb9c0ecd89244b"
+}

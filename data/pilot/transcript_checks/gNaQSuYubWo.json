@@ -1,0 +1,21 @@
+{
+  "youtube_id": "gNaQSuYubWo",
+  "catalog_title": "Salsa básico nivel 2: setenta cambiado y encuentro libre",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=gNaQSuYubWo",
+  "attempted_at_utc": "2026-12-07T19:45:29.956892+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 100,
+  "word_occurrences": 655,
+  "raw_path": "data/raw/transcripts/gNaQSuYubWo.json",
+  "raw_sha256": "ac3cb5f8c571e3ff9bcc71f568f13707028ce9eae3f8b4cc5b6f98a1773079b4",
+  "normalized_path": "data/transcripts/gNaQSuYubWo.jsonl",
+  "normalized_sha256": "b27fd8321f18341cba140446dff62e6cf999fb689ed1a3cfec666f4ed5574e6f"
+}

@@ -1,0 +1,21 @@
+{
+  "youtube_id": "EeYajOzvUjs",
+  "catalog_title": "5 Fundamentos de Bachata: 05 - Vueltas por detrás y *BONUS",
+  "collections": [
+    "Bachata en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=EeYajOzvUjs",
+  "attempted_at_utc": "2026-12-07T19:45:03.523972+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 329,
+  "word_occurrences": 1818,
+  "raw_path": "data/raw/transcripts/EeYajOzvUjs.json",
+  "raw_sha256": "d23ffc526c725b7d3884de58c93cd9866de9d3265ea66655bbeed8ac1a260694",
+  "normalized_path": "data/transcripts/EeYajOzvUjs.jsonl",
+  "normalized_sha256": "29e3f10a6eaf1c31f9fe833715afd7f37f48c28887a3ef84b1c5fedd2db8e61e"
+}

@@ -1,0 +1,21 @@
+{
+  "youtube_id": "rl3Gx7Wf5HI",
+  "catalog_title": "Salsa pasos libres básico - intermedio 13 de sept 2021",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=rl3Gx7Wf5HI",
+  "attempted_at_utc": "2026-12-07T19:45:31.034684+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 211,
+  "word_occurrences": 1322,
+  "raw_path": "data/raw/transcripts/rl3Gx7Wf5HI.json",
+  "raw_sha256": "cd42d1025e403399685d680dda8d8b080db46681df01cce74f044be66be832fe",
+  "normalized_path": "data/transcripts/rl3Gx7Wf5HI.jsonl",
+  "normalized_sha256": "50aa16d3973ba303a62ff8aacf6e909e8f4fddffeab980e5135add863a5283a7"
+}

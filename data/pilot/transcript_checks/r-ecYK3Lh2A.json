@@ -1,0 +1,22 @@
+{
+  "youtube_id": "r-ecYK3Lh2A",
+  "catalog_title": "Salsa en Parejas nivel 2 : cross, setenta y enchufa",
+  "collections": [
+    "Salsa en Parejas Básico",
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=r-ecYK3Lh2A",
+  "attempted_at_utc": "2026-12-07T19:45:13.863204+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 96,
+  "word_occurrences": 634,
+  "raw_path": "data/raw/transcripts/r-ecYK3Lh2A.json",
+  "raw_sha256": "4526564b43b7cdbc37d179fec6724cbab7abffef03edb87c330a6c9484c07e85",
+  "normalized_path": "data/transcripts/r-ecYK3Lh2A.jsonl",
+  "normalized_sha256": "37149a8743eba0d101f19f8b907e8ca0ee95b03475739a80f52689f94b0b4e18"
+}

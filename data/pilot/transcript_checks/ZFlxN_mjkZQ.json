@@ -1,0 +1,21 @@
+{
+  "youtube_id": "ZFlxN_mjkZQ",
+  "catalog_title": "Salsa en Parejas nivel 3 : Enchufa con Enrollo",
+  "collections": [
+    "Salsa en Parejas Avanzado"
+  ],
+  "url": "https://www.youtube.com/watch?v=ZFlxN_mjkZQ",
+  "attempted_at_utc": "2026-12-07T19:45:35.628601+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 77,
+  "word_occurrences": 543,
+  "raw_path": "data/raw/transcripts/ZFlxN_mjkZQ.json",
+  "raw_sha256": "96a473b8382e9cbfa3d44fbd6c03f81dc0db6bfbc743a4aa6f35f9e4909fe102",
+  "normalized_path": "data/transcripts/ZFlxN_mjkZQ.jsonl",
+  "normalized_sha256": "5a29f1b99a17a155ee670178e270e421fe160e1b7cba62c6752064033b4d4160"
+}

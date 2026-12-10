@@ -1,0 +1,21 @@
+{
+  "youtube_id": "3LBhVGmxGek",
+  "catalog_title": "Estilo de mujer en salsa en pareja intermedio - avanzado 10 de febrero 2021",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=3LBhVGmxGek",
+  "attempted_at_utc": "2026-12-07T19:45:37.694754+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 284,
+  "word_occurrences": 1825,
+  "raw_path": "data/raw/transcripts/3LBhVGmxGek.json",
+  "raw_sha256": "cc1034573aac706c1c3177bad77ef039cfab08cf77cf85ff83308afb95514d93",
+  "normalized_path": "data/transcripts/3LBhVGmxGek.jsonl",
+  "normalized_sha256": "a819155c10b1094635e9c3902c40ca31aabe2d87e02b19c0b926d9de00a252fc"
+}

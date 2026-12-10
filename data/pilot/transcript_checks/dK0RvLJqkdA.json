@@ -1,0 +1,21 @@
+{
+  "youtube_id": "dK0RvLJqkdA",
+  "catalog_title": "Salsa pasos libres básico : 5 de ago 2021",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=dK0RvLJqkdA",
+  "attempted_at_utc": "2026-12-07T19:45:44.744899+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 815,
+  "word_occurrences": 4503,
+  "raw_path": "data/raw/transcripts/dK0RvLJqkdA.json",
+  "raw_sha256": "08eaa3852dd05e0eeeea4e2fccfa9b22dec46957e9fd18ebdbf1b022ca16eaab",
+  "normalized_path": "data/transcripts/dK0RvLJqkdA.jsonl",
+  "normalized_sha256": "908acaf621d2cb95c8ead4a73902db9c0871c736c8dc3c6ce23e9437d4361c5a"
+}

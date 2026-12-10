@@ -1,0 +1,21 @@
+{
+  "youtube_id": "xwIyr0FwFlw",
+  "catalog_title": "5 Fundamentos de Salsa: 04 Open Break / Base Cubana / Para tí, para mí / Guapea",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=xwIyr0FwFlw",
+  "attempted_at_utc": "2026-12-07T19:45:16.401761+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 226,
+  "word_occurrences": 1044,
+  "raw_path": "data/raw/transcripts/xwIyr0FwFlw.json",
+  "raw_sha256": "a47357c108622083c4d5b8dcca6e6c0f95005ce481c2fbddf6ab9cbb59e8573c",
+  "normalized_path": "data/transcripts/xwIyr0FwFlw.jsonl",
+  "normalized_sha256": "2d0eaf4f3a4ba8d651cfdad95117477c9118a48a58d9e0015ac8d8851675d58d"
+}

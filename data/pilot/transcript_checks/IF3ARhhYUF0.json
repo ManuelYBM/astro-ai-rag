@@ -1,0 +1,21 @@
+{
+  "youtube_id": "IF3ARhhYUF0",
+  "catalog_title": "Salsa en parejas intermedio avanzado 9 de febrero 22",
+  "collections": [
+    "Salsa en Parejas Avanzado"
+  ],
+  "url": "https://www.youtube.com/watch?v=IF3ARhhYUF0",
+  "attempted_at_utc": "2026-12-07T19:45:40.813432+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 71,
+  "word_occurrences": 483,
+  "raw_path": "data/raw/transcripts/IF3ARhhYUF0.json",
+  "raw_sha256": "3e8437e57f2035a78f108647539f60049bde9d47f49dea27e0a94695ed330043",
+  "normalized_path": "data/transcripts/IF3ARhhYUF0.jsonl",
+  "normalized_sha256": "93070ef7371770e1181d300e66f419e6088b826d3a51b84e1bcf70336c796a39"
+}

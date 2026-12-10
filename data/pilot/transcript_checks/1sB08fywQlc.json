@@ -1,0 +1,21 @@
+{
+  "youtube_id": "1sB08fywQlc",
+  "catalog_title": "Bachata Pasos Libres Básico e Intermedio 2 x 1 - 04",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=1sB08fywQlc",
+  "attempted_at_utc": "2026-12-07T19:44:59.691853+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 437,
+  "word_occurrences": 2957,
+  "raw_path": "data/raw/transcripts/1sB08fywQlc.json",
+  "raw_sha256": "66c2eee813b8b9fb372dd2f1150441ff5f31854f090a9fcef70cbdcf632bf905",
+  "normalized_path": "data/transcripts/1sB08fywQlc.jsonl",
+  "normalized_sha256": "124ce2ed86856710d17b96cd231069ef7ea8f294d8b5cb76214c21697c02a2b1"
+}

@@ -1,0 +1,21 @@
+{
+  "youtube_id": "ESO5SbvdTLw",
+  "catalog_title": "Enchufa doble: salsa parejas básico",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=ESO5SbvdTLw",
+  "attempted_at_utc": "2026-12-07T19:45:18.288315+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 69,
+  "word_occurrences": 480,
+  "raw_path": "data/raw/transcripts/ESO5SbvdTLw.json",
+  "raw_sha256": "ee0bdc1ba45767cb9a50be92ac3bc127057d7ce721d6af9f466136887fe58fac",
+  "normalized_path": "data/transcripts/ESO5SbvdTLw.jsonl",
+  "normalized_sha256": "d04282f6bbdc4cc088c9b1a327a3946851cdae509ec7c5a7decac81665caabc6"
+}

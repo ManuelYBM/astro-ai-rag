@@ -1,0 +1,21 @@
+{
+  "youtube_id": "UyNPhS0GMwQ",
+  "catalog_title": "Salsa en Pareja Nivel 2 : Enchufa, cross con vuelta combo",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=UyNPhS0GMwQ",
+  "attempted_at_utc": "2026-12-07T19:45:25.272724+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 93,
+  "word_occurrences": 619,
+  "raw_path": "data/raw/transcripts/UyNPhS0GMwQ.json",
+  "raw_sha256": "3c73cc480fd7b72fc5498bec0c3ccce7f1a818f43c85a78f98c1f4f7b16ce7a7",
+  "normalized_path": "data/transcripts/UyNPhS0GMwQ.jsonl",
+  "normalized_sha256": "3471ceb6de72d50ef1189147d1a493dd7848264e7be09666f342ff9f757714bb"
+}

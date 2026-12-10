@@ -1,0 +1,21 @@
+{
+  "youtube_id": "QSs4T68j56k",
+  "catalog_title": "Salsa pasos libres con afro pachanga intermedio 26 de nov",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=QSs4T68j56k",
+  "attempted_at_utc": "2026-12-07T19:45:08.223760+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 89,
+  "word_occurrences": 518,
+  "raw_path": "data/raw/transcripts/QSs4T68j56k.json",
+  "raw_sha256": "fe001d34d046bec6620d0c970d7bb706ecfeb521212a1b4bf5dc0f25f3fb1a1e",
+  "normalized_path": "data/transcripts/QSs4T68j56k.jsonl",
+  "normalized_sha256": "e862281c926f35d5c32c2d1e993de40c5ec923cdef500d9355c0b6a2b3609cd3"
+}

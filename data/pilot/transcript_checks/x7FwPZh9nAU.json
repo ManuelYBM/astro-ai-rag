@@ -1,0 +1,21 @@
+{
+  "youtube_id": "x7FwPZh9nAU",
+  "catalog_title": "Lo + básico de Chachachá en 2 minutos",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=x7FwPZh9nAU",
+  "attempted_at_utc": "2026-12-07T19:45:10.808260+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 29,
+  "word_occurrences": 215,
+  "raw_path": "data/raw/transcripts/x7FwPZh9nAU.json",
+  "raw_sha256": "a9cd749802fe25f7c4a93bdad69ecee31306663508b5a44cf89e18767b936cfc",
+  "normalized_path": "data/transcripts/x7FwPZh9nAU.jsonl",
+  "normalized_sha256": "96cf25093b273d2f7d148acf229c97171ffc4f770f4426ca52ff2aaf269b7c68"
+}

@@ -1,0 +1,22 @@
+{
+  "youtube_id": "DpKnbBdPb-o",
+  "catalog_title": "Salsa Nivel 2 - Basico - Enchufa con enrollo",
+  "collections": [
+    "Salsa en Parejas Básico",
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=DpKnbBdPb-o",
+  "attempted_at_utc": "2026-12-07T19:45:27.994531+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 60,
+  "word_occurrences": 414,
+  "raw_path": "data/raw/transcripts/DpKnbBdPb-o.json",
+  "raw_sha256": "7b93bd16d961e963f4d5e4d5f31180c41331b563a45b83695e3c49b06cb7fda4",
+  "normalized_path": "data/transcripts/DpKnbBdPb-o.jsonl",
+  "normalized_sha256": "3625b6fce567f8b3b81294ed8b3387f94953fa669386f44cc6318c46094b4f67"
+}

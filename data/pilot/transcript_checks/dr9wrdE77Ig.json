@@ -1,0 +1,21 @@
+{
+  "youtube_id": "dr9wrdE77Ig",
+  "catalog_title": "Salsa básico nivel 2.5 - Resbalón",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=dr9wrdE77Ig",
+  "attempted_at_utc": "2026-12-07T19:45:28.943546+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 70,
+  "word_occurrences": 497,
+  "raw_path": "data/raw/transcripts/dr9wrdE77Ig.json",
+  "raw_sha256": "f9b6aead83e542988ffc51fadbf4d579691bd7356942c3539986f504e89f3639",
+  "normalized_path": "data/transcripts/dr9wrdE77Ig.jsonl",
+  "normalized_sha256": "4e061e558db635579e783a47e544e9987491a8e715fd3d49a81ccd1ac7c6fc2a"
+}

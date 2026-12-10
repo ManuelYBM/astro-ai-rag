@@ -1,0 +1,21 @@
+{
+  "youtube_id": "4SveC9vRIBc",
+  "catalog_title": "Bachata Basico - Dos brazos arriba y pareja cerrada",
+  "collections": [
+    "Bachata en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=4SveC9vRIBc",
+  "attempted_at_utc": "2026-12-07T19:45:04.466643+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 88,
+  "word_occurrences": 589,
+  "raw_path": "data/raw/transcripts/4SveC9vRIBc.json",
+  "raw_sha256": "93454b935073fe8376e883374fb64d982b83c34c1f29c419096eb67cca5c076b",
+  "normalized_path": "data/transcripts/4SveC9vRIBc.jsonl",
+  "normalized_sha256": "9b3edde66955309a3d8108ba4a917c198b7ec51f8bae6c59dbf707ee6140fcc9"
+}

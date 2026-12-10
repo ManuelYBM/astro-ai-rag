@@ -1,0 +1,21 @@
+{
+  "youtube_id": "sMNWVuf8GkE",
+  "catalog_title": "¿Cómo mover la cadera? Salsa estilo de chica nivel básico 10 de dic 21",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=sMNWVuf8GkE",
+  "attempted_at_utc": "2026-12-07T19:45:45.710619+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 59,
+  "word_occurrences": 348,
+  "raw_path": "data/raw/transcripts/sMNWVuf8GkE.json",
+  "raw_sha256": "96c0f08b1962e4ab1d84563975e7edd6dcd6df8e109ef075da86fc76853a922c",
+  "normalized_path": "data/transcripts/sMNWVuf8GkE.jsonl",
+  "normalized_sha256": "46e0491c1f33d57428bd571bb40528c9e16ea916c035c75b7d0571b6dd5d84f5"
+}

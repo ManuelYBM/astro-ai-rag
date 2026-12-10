@@ -1,0 +1,21 @@
+{
+  "youtube_id": "VLiAtZFp3Ns",
+  "catalog_title": "Salsa Nivel 2 : Cross con vuelta izq y derecha",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=VLiAtZFp3Ns",
+  "attempted_at_utc": "2026-12-07T19:45:33.239030+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 114,
+  "word_occurrences": 805,
+  "raw_path": "data/raw/transcripts/VLiAtZFp3Ns.json",
+  "raw_sha256": "0e0c7df96c0978c8473562f2f6d3615bf034e3bf2c6e503e6c05dd0414213cd5",
+  "normalized_path": "data/transcripts/VLiAtZFp3Ns.jsonl",
+  "normalized_sha256": "6d27c31dcf65ac0717c574c25d21aa3e2e75b0e534e2f477001aad8c6b6a29d9"
+}

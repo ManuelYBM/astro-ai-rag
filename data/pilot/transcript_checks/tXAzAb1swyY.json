@@ -1,0 +1,21 @@
+{
+  "youtube_id": "tXAzAb1swyY",
+  "catalog_title": "5 Fundamentos de Salsa: 07 Cross body lead con vueltas (Adentro y Afuera)",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=tXAzAb1swyY",
+  "attempted_at_utc": "2026-12-07T19:45:17.259071+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 394,
+  "word_occurrences": 2248,
+  "raw_path": "data/raw/transcripts/tXAzAb1swyY.json",
+  "raw_sha256": "6723036ee202a97aa6f53b95c3612cd9e2ae3d4105fd38a8e0594f42d00ef1f4",
+  "normalized_path": "data/transcripts/tXAzAb1swyY.jsonl",
+  "normalized_sha256": "11c0e5c51cee1d970f770e43033937b3a105451af6839b2e3a42e11e647a100e"
+}

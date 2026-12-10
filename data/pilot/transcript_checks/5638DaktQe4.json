@@ -1,0 +1,21 @@
+{
+  "youtube_id": "5638DaktQe4",
+  "catalog_title": "Salsa en parejas básico nivel 2 : setenta completo",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=5638DaktQe4",
+  "attempted_at_utc": "2026-12-07T19:45:15.511261+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 115,
+  "word_occurrences": 789,
+  "raw_path": "data/raw/transcripts/5638DaktQe4.json",
+  "raw_sha256": "0edb14a0766161c21be79139b9c6b98be72e787d28f827731f1ba32ffebdbc86",
+  "normalized_path": "data/transcripts/5638DaktQe4.jsonl",
+  "normalized_sha256": "70542e8c172bdc99fe7f4fefcbc5df07f2ff97ef6dc14f099f47ba0a082be516"
+}

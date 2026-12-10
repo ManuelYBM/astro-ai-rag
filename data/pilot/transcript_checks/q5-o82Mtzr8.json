@@ -1,0 +1,21 @@
+{
+  "youtube_id": "q5-o82Mtzr8",
+  "catalog_title": "Bachata en Parejas pasos libres y rompo en pareja",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=q5-o82Mtzr8",
+  "attempted_at_utc": "2026-12-07T19:45:00.680629+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 69,
+  "word_occurrences": 487,
+  "raw_path": "data/raw/transcripts/q5-o82Mtzr8.json",
+  "raw_sha256": "b09a183108105d87070fd051d17c2827d86f537d5d5d89fd40485cfc51141890",
+  "normalized_path": "data/transcripts/q5-o82Mtzr8.jsonl",
+  "normalized_sha256": "f9caf5a225ab68d1543d4537ffb285e5e8a6be405350034800b09b2c93122ebe"
+}

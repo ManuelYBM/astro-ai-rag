@@ -1,0 +1,21 @@
+{
+  "youtube_id": "0b9PkZpcLEU",
+  "catalog_title": "¿Sabes hacer PACHANGA? Chécate esta clase de pasos libres del 19 de nov : On1 intermedio",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=0b9PkZpcLEU",
+  "attempted_at_utc": "2026-12-07T19:45:08.992998+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 861,
+  "word_occurrences": 6159,
+  "raw_path": "data/raw/transcripts/0b9PkZpcLEU.json",
+  "raw_sha256": "27abb840f6c9bf6cfa05009433583d761613e22b929d99a2557ece10d62c5e2c",
+  "normalized_path": "data/transcripts/0b9PkZpcLEU.jsonl",
+  "normalized_sha256": "6a98632c1f8bd27a106b329d1eeeb197ed9fbc10f23ef888d0f911d4d723f67e"
+}

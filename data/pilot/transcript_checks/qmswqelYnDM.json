@@ -1,0 +1,21 @@
+{
+  "youtube_id": "qmswqelYnDM",
+  "catalog_title": "Salsa en pareja Nivel 1 - Cross, vuelta, enchufa",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=qmswqelYnDM",
+  "attempted_at_utc": "2026-12-07T19:45:14.654221+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 82,
+  "word_occurrences": 587,
+  "raw_path": "data/raw/transcripts/qmswqelYnDM.json",
+  "raw_sha256": "4349226b0d126c64d42fea6d5a9f6891fcee955e920885b3d7f357c596974a31",
+  "normalized_path": "data/transcripts/qmswqelYnDM.jsonl",
+  "normalized_sha256": "26aec1a30723c6d5045d4d828eb3f47ec0352cd3a694cab81fd481261c6b4961"
+}

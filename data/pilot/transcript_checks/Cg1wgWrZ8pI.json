@@ -1,0 +1,21 @@
+{
+  "youtube_id": "Cg1wgWrZ8pI",
+  "catalog_title": "Bachata en Pareja Principiantes : vuelta de reversa",
+  "collections": [
+    "Bachata en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=Cg1wgWrZ8pI",
+  "attempted_at_utc": "2026-12-07T19:44:57.831478+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 131,
+  "word_occurrences": 946,
+  "raw_path": "data/raw/transcripts/Cg1wgWrZ8pI.json",
+  "raw_sha256": "494ed4291541241bbcd31bb9191e80ea1dbcb60f237db61b56fc7accd051ca40",
+  "normalized_path": "data/transcripts/Cg1wgWrZ8pI.jsonl",
+  "normalized_sha256": "56e3153a1163513b598d45d146ab30a47b07f8caaabb607c8b68ff2dcd8ea346"
+}

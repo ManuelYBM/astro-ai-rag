@@ -1,0 +1,21 @@
+{
+  "youtube_id": "kjhKvsd7FaQ",
+  "catalog_title": "5 Fundamentos de Bachata: 02 - Cajita",
+  "collections": [
+    "Bachata en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=kjhKvsd7FaQ",
+  "attempted_at_utc": "2026-12-07T19:45:02.405460+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 259,
+  "word_occurrences": 1436,
+  "raw_path": "data/raw/transcripts/kjhKvsd7FaQ.json",
+  "raw_sha256": "f2671f54f54beb23f77358d6e669c2466bb41b2e5d180f1cf2a353842955f84a",
+  "normalized_path": "data/transcripts/kjhKvsd7FaQ.jsonl",
+  "normalized_sha256": "acc5fd05328335038e39edd8cacd57a136c8da2a780368ecd940bbd7d9e7afa3"
+}

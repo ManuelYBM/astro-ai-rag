@@ -1,0 +1,21 @@
+{
+  "youtube_id": "u7-jo2fEpyg",
+  "catalog_title": "Salsa Parejas Básico : Vueltas de ambos y variaciones",
+  "collections": [
+    "Salsa en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=u7-jo2fEpyg",
+  "attempted_at_utc": "2026-12-07T19:45:20.889777+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 122,
+  "word_occurrences": 920,
+  "raw_path": "data/raw/transcripts/u7-jo2fEpyg.json",
+  "raw_sha256": "ad29e2903362a75ebc7e918fc386c6548e6347cdba78940eeb4912527ba317e3",
+  "normalized_path": "data/transcripts/u7-jo2fEpyg.jsonl",
+  "normalized_sha256": "1f2dded689b2c8437388bda61ed9961e528cfd5608837aba1af16cfd440b51f4"
+}

@@ -1,0 +1,21 @@
+{
+  "youtube_id": "VqRHv6q8ktU",
+  "catalog_title": "Salsa Pasos Libres Básico - 04",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=VqRHv6q8ktU",
+  "attempted_at_utc": "2026-12-07T19:45:42.798641+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 244,
+  "word_occurrences": 1325,
+  "raw_path": "data/raw/transcripts/VqRHv6q8ktU.json",
+  "raw_sha256": "31ce13713a07ac8a27488c5f16734f22edc7b16eb33da944aa719b894ee2b440",
+  "normalized_path": "data/transcripts/VqRHv6q8ktU.jsonl",
+  "normalized_sha256": "4f8075729c8ffaef382d866f1b252e26de5c5c13b1ae6ad73a95d472fb911040"
+}

@@ -1,0 +1,21 @@
+{
+  "youtube_id": "4LDAYXwnjmw",
+  "catalog_title": "Salsa Nivel 2 : Cross con las dos vueltas combo",
+  "collections": [
+    "Salsa en Parejas Intermedio"
+  ],
+  "url": "https://www.youtube.com/watch?v=4LDAYXwnjmw",
+  "attempted_at_utc": "2026-12-07T19:45:32.231657+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 149,
+  "word_occurrences": 1027,
+  "raw_path": "data/raw/transcripts/4LDAYXwnjmw.json",
+  "raw_sha256": "35b1331193bc310378e71bbdbe59662ae06cf8173486e5042c31810c24d8eddc",
+  "normalized_path": "data/transcripts/4LDAYXwnjmw.jsonl",
+  "normalized_sha256": "c1ea1d52aad0827da6e1d690b79efade99ed024363391b43bd7aef71d8492265"
+}

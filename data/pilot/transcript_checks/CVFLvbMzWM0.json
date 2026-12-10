@@ -1,0 +1,21 @@
+{
+  "youtube_id": "CVFLvbMzWM0",
+  "catalog_title": "Bachata en pareja Básico Intermedio",
+  "collections": [
+    "Bachata en Parejas Inter."
+  ],
+  "url": "https://www.youtube.com/watch?v=CVFLvbMzWM0",
+  "attempted_at_utc": "2026-12-07T19:45:01.571709+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 119,
+  "word_occurrences": 790,
+  "raw_path": "data/raw/transcripts/CVFLvbMzWM0.json",
+  "raw_sha256": "b66fb3964988ea86a298b4e58715db13b74d78bba9b0feea14fff255f4a7a164",
+  "normalized_path": "data/transcripts/CVFLvbMzWM0.jsonl",
+  "normalized_sha256": "b00a99a716044bd5cddee0f1ea8271d59d9978e55d5c32d5ee1b9994f96aa975"
+}

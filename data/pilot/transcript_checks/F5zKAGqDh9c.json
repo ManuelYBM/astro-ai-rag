@@ -1,0 +1,21 @@
+{
+  "youtube_id": "F5zKAGqDh9c",
+  "catalog_title": "Bachata Principiantes - Movimiento de caderas",
+  "collections": [
+    "Bachata en Parejas Básico"
+  ],
+  "url": "https://www.youtube.com/watch?v=F5zKAGqDh9c",
+  "attempted_at_utc": "2026-12-07T19:45:07.320291+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 111,
+  "word_occurrences": 787,
+  "raw_path": "data/raw/transcripts/F5zKAGqDh9c.json",
+  "raw_sha256": "ba93e84d275e4f33c642562022f83d643401933e1ffd0a83527bcdc4d39030ed",
+  "normalized_path": "data/transcripts/F5zKAGqDh9c.jsonl",
+  "normalized_sha256": "20e14590a852b91e9b3b1ccecd9418de23d6e637cd5f91ed1a8d71318e584a90"
+}

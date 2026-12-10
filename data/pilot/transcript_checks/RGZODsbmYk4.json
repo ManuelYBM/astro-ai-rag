@@ -1,0 +1,21 @@
+{
+  "youtube_id": "RGZODsbmYk4",
+  "catalog_title": "Explicación detallada de Chachachá",
+  "collections": [
+    "Pasos Libres de Salsa y más"
+  ],
+  "url": "https://www.youtube.com/watch?v=RGZODsbmYk4",
+  "attempted_at_utc": "2026-12-07T19:45:12.157088+00:00",
+  "method": "youtube-transcript-api",
+  "review_status": "pending",
+  "redistribution_status": "not_verified",
+  "status": "downloaded",
+  "language_code": "es",
+  "is_generated": true,
+  "segments": 92,
+  "word_occurrences": 672,
+  "raw_path": "data/raw/transcripts/RGZODsbmYk4.json",
+  "raw_sha256": "c05a90e12453f0fd5b26d50f8ceaac61288c88fd917784c9fac3e4780470a353",
+  "normalized_path": "data/transcripts/RGZODsbmYk4.jsonl",
+  "normalized_sha256": "8b6ee99ec78a82801fab7777044877ebc2ec5b9a8e493e537dee22dce3fdf2bb"
+}
